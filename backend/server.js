@@ -33,3 +33,4 @@ mongoose.connect(process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/Student_Man
     .catch((error) => {
         console.log('MongoDB Connection Error:', error);
     });
+    module.exports = app;
